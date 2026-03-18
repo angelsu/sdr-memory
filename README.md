@@ -4,7 +4,7 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-46%20passing-brightgreen.svg)]()
+[![Tests](https://github.com/angelsu/sdr-memory/actions/workflows/ci.yml/badge.svg)](https://github.com/angelsu/sdr-memory/actions/workflows/ci.yml)
 
 > Bio-inspired memory system based on Numenta/HTM theory. Uses 4096-bit SDR
 > encoding with Hamming distance retrieval over pure SQLite WAL. Built-in
@@ -24,7 +24,7 @@
 | Search latency (1600 memories) | 2.4ms | — | — | 0.8ms* |
 | Memory footprint per entry | 512 bytes | ~3KB+ | ~5KB+ | ~1.5KB+ |
 
-*\*Measured against sentence-transformers/all-MiniLM-L6-v2 with 32-dim dense embeddings on the same dataset. See [benchmarks/](benchmarks/).*
+*\*Measured against sentence-transformers/all-MiniLM-L6-v2 with 32-dim dense embeddings on the same dataset. See [benchmarks/](benchmarks/). Mem0 and Zep benchmarks pending — [contributions welcome](https://github.com/angelsu/sdr-memory/issues).*
 
 **Trade-off:** SDR retrieval is pure brute-force over bit arrays — fast up to ~100K memories, but doesn't scale to millions like HNSW/FAISS. For LLM agent memory (typically 1K-50K entries), this is more than enough.
 
