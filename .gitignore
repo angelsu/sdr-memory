@@ -28,6 +28,9 @@ env/
 data/*.db
 data/*.jsonl
 
+# Archive
+_archive/
+
 # OS
 .DS_Store
 Thumbs.db
